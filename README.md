@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hi there 👋, Welcome to my GitHub! 
 
-<!--
-**lizh-coder/lizh-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm currently a sophomore exploring the world of computer science. I believe that writing clean code and building interesting projects is the best way to learn. 
 
-Here are some ideas to get you started:
+**🔭 What I'm currently working on:**
+- Deep diving into **C Programming** and building a solid foundation in data structures and algorithms.
+- Exploring server setups and automation (e.g., experimenting with Minecraft server deployments).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**🛠️ My Toolkit:**
+- **Languages:** C, Python
+- **Tools & IDEs:** CLion, PyCharm, Git
+
+**🌱 What's next:**
+Looking forward to contributing to open-source projects and expanding my backend development skills.
+
+---
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=lizh-coder&show_icons=true&theme=radical)
