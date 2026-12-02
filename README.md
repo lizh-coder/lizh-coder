@@ -1,17 +1,52 @@
-### Hi there 👋, Welcome to my GitHub! 
 
-I'm currently a sophomore exploring the world of computer science. I believe that writing clean code and building interesting projects is the best way to learn. 
+# Li Zehao
 
-**🔭 What I'm currently working on:**
-- Deep diving into **C Programming** and building a solid foundation in data structures and algorithms.
-- Exploring server setups and automation (e.g., experimenting with Minecraft server deployments).
+Computer Science undergraduate at Ocean University of China.
 
-**🛠️ My Toolkit:**
-- **Languages:** C, Python
-- **Tools & IDEs:** CLion, PyCharm, Git
+My interests lie in robotics, computer vision,
+and applied machine learning.
 
-**🌱 What's next:**
-Looking forward to contributing to open-source projects and expanding my backend development skills.
+## Selected work
+
+**[01 — Robot Grasping](https://github.com/lizh-coder/robot_grasping)**
+
+Robotic pick-and-place in Isaac Sim and on
+RoboMaster EP Core hardware.
+
+`ROS 2` / `Isaac Sim` / `Robotic Manipulation`
+
+**[02 — Real-time Object Detection](https://github.com/lizh-coder/yolo-bottle-mouse-ros2)**
+
+YOLO-based object detection deployed on NVIDIA
+Jetson with TensorRT and ROS 2.
+
+`Python` / `YOLO` / `TensorRT`
+
+**[03 — Vision-guided Robotic Sorting](https://github.com/lizh-coder/Classification-and-Scraping)**
+
+Integration of visual perception, robotic
+manipulation, and physical hardware.
+
+`Computer Vision` / `ROS 2` / `Isaac Sim`
+
+**[04 — Robotics Integration](https://github.com/lizh-coder/Robotics-Integration-Team-Project-I)**
+
+Trajectory optimization, drone racing,
+and robotic system integration.
+
+`ROS` / `Planning` / `Simulation`
+
+## Research interests
+
+- Robotic perception and manipulation
+- Acoustic sensing and human-computer interaction
+- Machine learning and embedded AI
+
+## Tools
+
+Python · C/C++ · ROS 2 · OpenCV · YOLO ·
+TensorRT · Isaac Sim · Linux · Git
 
 ---
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=lizh-coder&show_icons=true&theme=radical)
+
+<sub>Ocean University of China · Qingdao, China</sub>
