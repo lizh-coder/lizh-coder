@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="166" viewBox="0 0 432 166" role="img" aria-label="Robot Grasping">
+  <rect x="0.5" y="0.5" width="431" height="165" rx="14" fill="#fafaf9" stroke="#e5e7eb"/>
+
+  <!-- Eyebrow & Bespoke Icon -->
+  <text x="26" y="34" fill="#1d4ed8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.0">01 / MANIPULATION</text>
+  <g transform="translate(374,20)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="6" y1="28" x2="18" y2="28" stroke="#475569" stroke-width="1.5"/>
+    <path d="M10 28 L14 15 L24 9" stroke="#475569" stroke-width="1.6"/>
+    <circle cx="14" cy="15" r="2.2" fill="#fafaf9" stroke="#1d4ed8" stroke-width="1.5"/>
+    <path d="M24 9 L28 13 M24 9 L29 6" stroke="#475569" stroke-width="1.3"/>
+    <rect x="26" y="14" width="6" height="6" rx="1" stroke="#1d4ed8" stroke-width="1.3"/>
+  </g>
+
+  <!-- Title & Concise 2-Line Description -->
+  <text x="26" y="66" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="600" letter-spacing="-0.2">Robot Grasping</text>
+  <text x="26" y="92" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">End-to-end pick-and-place pipeline across</text>
+  <text x="26" y="111" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Isaac Sim and RoboMaster EP Core hardware.</text>
+
+  <!-- Bottom Metadata Bar -->
+  <line x1="26" y1="130" x2="406" y2="130" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="26" y="150" fill="#64748b" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="0.4">ROS 2 · Isaac Sim · Python</text>
+  <text x="406" y="150" fill="#1d4ed8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" text-anchor="end">↗</text>
+</svg>
