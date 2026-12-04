@@ -1,69 +1,46 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-    <img alt="Li Zehao — Robotics, Perception & Embedded Machine Learning" src="./assets/hero-light.svg" width="880">
-  </picture>
+  <img src="./assets/horizon.jpg" alt="Calm coastal horizon" width="100%" />
 </p>
 
-Computer Science undergraduate at Ocean University of China. Building embodied robotic systems across simulation, edge perception, and acoustic sensing.
+<br />
+
+## Li Zehao
+
+Computer Science undergraduate at Ocean University of China, Qingdao.  
+I work on robotics, computer vision, and embedded ML — mostly writing Python and C++ to connect simulation with physical machines, with a side interest in acoustic sensing.
+
+<br />
 
 ### Selected Work
 
-<p align="center">
-  <a href="https://github.com/lizh-coder/robot_grasping">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-grasping-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-grasping-light.svg">
-      <img alt="Robot Grasping" src="./assets/card-grasping-light.svg" width="49%">
-    </picture>
-  </a>&nbsp;
-  <a href="https://github.com/lizh-coder/yolo-bottle-mouse-ros2">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-yolo-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-yolo-light.svg">
-      <img alt="Real-Time Object Detection" src="./assets/card-yolo-light.svg" width="49%">
-    </picture>
-  </a>
-  <br/>
-  <a href="https://github.com/lizh-coder/Classification-and-Scraping">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-sorting-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-sorting-light.svg">
-      <img alt="Vision-Guided Robotic Sorting" src="./assets/card-sorting-light.svg" width="49%">
-    </picture>
-  </a>&nbsp;
-  <a href="https://github.com/lizh-coder/Robotics-Integration-Team-Project-I">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-integration-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-integration-light.svg">
-      <img alt="Robotics Integration & Planning" src="./assets/card-integration-light.svg" width="49%">
-    </picture>
-  </a>
-</p>
+- **[robot_grasping](https://github.com/lizh-coder/robot_grasping)**  
+  Fixed-point pick-and-place on RoboMaster EP Core, across Isaac Sim and physical hardware.  
+  <sub>ROS 2 · Isaac Sim · Python</sub>
 
-### Research Focus
+- **[yolo-bottle-mouse-ros2](https://github.com/lizh-coder/yolo-bottle-mouse-ros2)**  
+  FP16 TensorRT YOLO object detection running on NVIDIA Jetson over ROS 2.  
+  <sub>YOLO · TensorRT · NVIDIA Jetson</sub>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/pillars-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/pillars-light.svg">
-    <img alt="Research Focus: Robotics & Control, Acoustic HCI, Embedded AI" src="./assets/pillars-light.svg" width="880">
-  </picture>
-</p>
+- **[Classification-and-Scraping](https://github.com/lizh-coder/Classification-and-Scraping)**  
+  Vision-guided object classification and robotic sorting across simulated and real setups.  
+  <sub>Computer Vision · ROS 2 · Isaac Sim</sub>
 
-### Stack & Environment
+- **[Robotics-Integration-Team-Project-I](https://github.com/lizh-coder/Robotics-Integration-Team-Project-I)**  
+  Trajectory optimization and team drone-racing coursework in RViz.  
+  <sub>C++ · Planning · RViz</sub>
 
-**Languages** — `Python` · `C` · `C++`  
-**Robotics & Vision** — `ROS 2` · `Isaac Sim` · `OpenCV` · `YOLO` · `TensorRT` · `RViz`  
-**Platforms & Tools** — `NVIDIA Jetson` · `Linux` · `Git`
+<br />
 
-<br/>
+### Focus
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
-    <img alt="Li Zehao — Qingdao, China" src="./assets/footer-light.svg" width="880">
-  </picture>
-</p>
+Robotic perception & manipulation · Acoustic sensing & HCI · Embedded machine learning
+
+### Tools
+
+Python, C, C++ — ROS 2, Isaac Sim, OpenCV, YOLO, TensorRT, RViz — NVIDIA Jetson, Linux, Git
+
+<br />
+
+---
+
+<sub>Qingdao, China · <a href="https://github.com/lizh-coder?tab=repositories">Repositories</a></sub>
